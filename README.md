@@ -2,6 +2,8 @@
 
 An engine-sound simulator written in Rust. It has 36 engines, from a 125 cc two-stroke to a 30-litre radial. You drive them from a dashboard window, or render them to WAV files from the command line. It uses no audio samples and no crates: the simulation, the drawing and the Windows bindings are all in this repository.
 
+![The dashboard: Grand Tourer V12 at full throttle in fifth gear](docs/screenshots/gt-v12.png)
+
 ## Build and run
 
 You need Rust 1.88 or newer and nothing else.
