@@ -1,0 +1,19 @@
+[package]
+name = "redline"
+version = "0.1.0"
+edition = "2024"
+description = "Physically simulated engine sounds in pure Rust: no samples, no crates."
+license = "MIT"
+
+# Deliberately empty: everything, including the OS bindings, is written in this repo.
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+
+# Audio needs optimisation even while developing.
+[profile.dev]
+opt-level = 2
