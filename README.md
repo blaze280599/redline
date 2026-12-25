@@ -4,6 +4,15 @@ An engine-sound simulator written in Rust. It has 36 engines, from a 125 cc two-
 
 ![The dashboard: Grand Tourer V12 at full throttle in fifth gear](docs/screenshots/gt-v12.png)
 
+## Screenshots
+
+| | |
+|---|---|
+| ![Muscle V8 accelerating in second gear](docs/screenshots/muscle-v8.png) | ![Rally Five-cylinder on the rev limiter](docs/screenshots/rally-five.png) |
+| Muscle V8, accelerating in second gear | Rally Five-cylinder, on the rev limiter |
+| ![Radial Nine with its propeller display](docs/screenshots/radial-nine.png) | ![Spectrogram of the Grand Tourer V12](docs/screenshots/gt-v12-spectrogram.png) |
+| Radial Nine, turning a propeller | Spectrogram of the V12 on the dyno, from `redline analyse gt-v12 --script sweep --png OUT.png` |
+
 ## Build and run
 
 You need Rust 1.88 or newer and nothing else.
