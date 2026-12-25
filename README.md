@@ -189,3 +189,7 @@ Two projects inspired this one. Both are under the MIT licence:
 - [firing-order](https://github.com/Meenic/firing-order) by Meenic
 
 The simulation code here was written for this project, and no samples were taken from either one. Some things do come from firing-order: part of the engine line-up, a dozen engine names, the friction curve, and starting figures for some engines, which were then reworked.
+
+## Licence
+
+[MIT](LICENSE). The notice for the parts taken from firing-order is in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
